@@ -10,3 +10,4 @@ Welcome to the monolith.webshop wiki!
 - add project to git with vcs -> import -> create local
 - install mysql node module (integrate into dependencies, check with npm list in project folder)
 - basic-auth module installed (but useless bc sessions!)
+- jsonwebtoken module and cookies module installed
