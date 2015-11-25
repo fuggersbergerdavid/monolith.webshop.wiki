@@ -9,6 +9,7 @@ Welcome to the monolith.webshop wiki!
 - create new ws nodejs express project
 - add project to git with vcs -> import -> create local
 - install mysql node module (integrate into dependencies, check with npm list in project folder)
+- create mysql db, tables ...
 - basic-auth module installed (but useless bc sessions!)
 - jsonwebtoken module and cookies module installed
 
