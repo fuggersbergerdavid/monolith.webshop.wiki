@@ -1,5 +1,5 @@
 Welcome to the monolith.webshop wiki!
-
+# What was done:
 - Install Ubuntu 14.0.2 (encrypt) -> upgrade to 14.0.4
 - make dir /work and /tools
 - Install Webstorm with Student license
@@ -11,3 +11,9 @@ Welcome to the monolith.webshop wiki!
 - install mysql node module (integrate into dependencies, check with npm list in project folder)
 - basic-auth module installed (but useless bc sessions!)
 - jsonwebtoken module and cookies module installed
+
+# Ideas
+- delete customer -> delete from shopingcart, orders, ... where ... transaction. Not possible in ms this way!
+- 
+
+
