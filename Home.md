@@ -1,0 +1,12 @@
+Welcome to the monolith.webshop wiki!
+
+- Install Ubuntu 14.0.2 (encrypt) -> upgrade to 14.0.4
+- make dir /work and /tools
+- Install Webstorm with Student license
+- Install Nodejs and build-essential (package registry npm is included) from https://nodejs.org/en/download/package-manager/
+- install mysql: sudo apt-get install mysql-server 
+- install git: sudo apt-get install git
+- create new ws nodejs express project
+- add project to git with vcs -> import -> create local
+- install mysql node module (integrate into dependencies, check with npm list in project folder)
+- basic-auth module installes (but useless)
