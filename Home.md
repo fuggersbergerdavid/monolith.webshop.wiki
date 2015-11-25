@@ -13,8 +13,7 @@ Welcome to the monolith.webshop wiki!
 - jsonwebtoken module and cookies module installed
 
 # Ideas
-
-- delete customer -> delete from shopingcart, orders, ... where name=asd.. transaction. Not possible in ms this way!
+- Delete customer -> delete from shopingcart, orders, ... where name=asd.. transaction. Not possible in ms this way!
 - 
 
 
