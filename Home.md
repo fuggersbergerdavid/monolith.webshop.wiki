@@ -22,5 +22,11 @@ Welcome to the monolith.webshop wiki!
 - no db operation chain in transaction -> no rollbacks, less consistent, handle failure 
 - session for anonym across different services / instances?
 
+# TIL
+- Mysql Database cocurrent transactions force commit/rollback within session/connection
+- 4 isolation levels, serializable might lead to deadlocks
+
+
+
 
 
