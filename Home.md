@@ -17,4 +17,10 @@ Welcome to the monolith.webshop wiki!
 - Delete customer -> delete from shopingcart, orders, ... where name=asd.. transaction. Not possible in ms this way!
 - Rollback when product-- fails then inconsistent order shopiingcart restore how?
 
+# Differences
+- no foreign key on delete cascade -> less consistent, more database operations (1 -> 3)
+- no db operation chain in transaction -> no rollbacks, less consistent, handle failure 
+- session for anonym across different services / instances
+
+
 
