@@ -12,6 +12,7 @@ Welcome to the monolith.webshop wiki!
 - create mysql db, tables ...
 - basic-auth module installed (but useless bc sessions!)
 - jsonwebtoken module and cookies module installed
+- express-session module installed
 
 # Ideas
 - Delete customer -> delete from shopingcart, orders, ... where name=asd.. transaction. Not possible in ms this way!
